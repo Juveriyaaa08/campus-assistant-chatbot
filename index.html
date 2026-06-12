@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Campus Assistant Chatbot</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="logo-section">
+
+            <img src="logo.png" class="logo" alt="College Logo">
+
+            <div>
+                <h1> Campus Assistant</h1>
+                <p>Your Smart College Information Bot</p>
+            </div>
+
+        </div>
+
+        <button id="darkModeBtn">🌙</button>
+
+    </div>
+
+    <div id="chat-box" class="chat-box">
+
+        <div class="message bot">
+            Hello 👋 Welcome to Campus Assistant.
+            <br><br>
+            I can help you with:
+            <br>• Admission Information
+            <br>• Course Details
+            <br>• Library Timings
+            <br>• Upcoming Events
+            <br>• Contact Information
+        </div>
+
+    </div>
+
+    <div class="quick-buttons">
+
+        <button onclick="quickMessage('admission')">
+            Admission
+        </button>
+
+        <button onclick="quickMessage('courses')">
+            Courses
+        </button>
+
+        <button onclick="quickMessage('library')">
+            Library
+        </button>
+
+        <button onclick="quickMessage('events')">
+            Events
+        </button>
+
+        <button onclick="quickMessage('contact')">
+            Contact
+        </button>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Ask me anything..."
+        >
+
+        <button onclick="startVoice()">🎤</button>
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
